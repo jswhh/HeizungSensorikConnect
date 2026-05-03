@@ -1,5 +1,5 @@
 // HeizungSensorikConnect.ino
-// 
+// Version 1.0 
 // für Wemos D1 Mini
 
 #include <ESP8266WiFi.h>
